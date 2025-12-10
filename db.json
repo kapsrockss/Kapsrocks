@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "c23d",
+      "name": "Raghunath S Allam",
+      "email": "raghu.sharath@gmail.com",
+      "password": "Vignesh1@",
+      "isAdmin": true
+    },
+    {
+      "id": "3uo2o0",
+      "name": "Peerless",
+      "email": "peerlessmails@gmail.com",
+      "password": "Vignesh1@",
+      "isAdmin": false
+    },
+    {
+      "id": "fppecl",
+      "name": "Aadmin",
+      "email": "admin@gmail.com",
+      "password": "Vignesh1@",
+      "isAdmin": true
+    },
+    {
+      "id": "g0skh5",
+      "name": "Dummy",
+      "email": "dummy@gmail.com",
+      "password": "Vignesh1@",
+      "isAdmin": false
+    }
+  ],
+  "posts": [
+    {
+      "id": "xyz1",
+      "title": "My First Post",
+      "content": "Hello!",
+      "author": "Raghunath",
+      "approved": false
+    }
+  ]
+}
